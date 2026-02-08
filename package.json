@@ -1,0 +1,26 @@
+{
+  "name": "anti-spoofing",
+  "version": "0.1.0",
+  "description": "Anti-Spoofing",
+  "main": "dist/anti-spoofing.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/anti-spoofing.js",
+    "dev": "npx tsx anti-spoofing.ts",
+    "ne": "node --experimental-strip-types --disable-warning='ExperimentalWarning' --env-file .env",
+    "rebuild-tfjs": "npm rebuild @tensorflow/tfjs-node --build-addon-from-source"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@tensorflow/tfjs-node": "^4.22.0",
+    "@vladmandic/face-api": "^1.7.3",
+    "@vladmandic/pilogger": "^0.4.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

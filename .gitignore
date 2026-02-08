@@ -1,0 +1,13 @@
+saved-model
+node_modules
+train/real
+train/fake
+pnpm-lock.yaml
+dist/
+.env
+.DS_Store
+*.jpg
+*.png
+roberto.png
+fake.jpg
+woovi.jpg
